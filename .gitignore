@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Personal engineering journal (never commit)
+journal/
+
+# Fine-tuned model checkpoints (large, regenerable)
+models/
+
+# Raw dataset (download from Kaggle: "Medical Transcriptions" by tboyle10, CC0)
+mtsamples.csv
+
+# Derived train/test split (regenerate from 01_cleaning_and_baselines.ipynb)
+data/
+
+# Jupyter autosave copies
+.ipynb_checkpoints/
